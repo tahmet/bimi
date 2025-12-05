@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 100 100">
+  <!-- Beyaz arka plan -->
+  <rect x="0" y="0" width="100" height="100" fill="#FFFFFF"></rect>
+
+  <!-- Köşeleri yuvarlatılmış ince kırmızı çerçeve -->
+  <rect x="8" y="8" width="84" height="84" rx="16" ry="16" fill="none" stroke="#E53935" stroke-width="2"></rect>
+
+  <!-- Kırmızı tanrikulu.net yazısı -->
+  <text x="50" y="55" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#E53935">
+    tanrikulu.net
+  </text>
+</svg>
